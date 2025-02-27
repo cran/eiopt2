@@ -1,0 +1,12 @@
+87150a233a5707378e9ff0c01b8d81ae *DESCRIPTION
+a26822d897e9f25df22e075ba02b0f71 *NAMESPACE
+7268f67f6a6c697d774068af5d21035c *R/auxiliary_functions.R
+a6f38d6f2b2b198a3a1347e2ba12e79d *R/eiopt2.R
+b509372fdecc5a86107bbd3bf84654ca *R/plot.eiopt2.R
+8942887f2a9d159bc47ec98589874b51 *R/print.eiopt2.R
+005c35b8f38513178b086b7d89602445 *R/summary.eiopt2.R
+eecd2dd6c7f426ab079085af6693dcec *man/eiopt2.Rd
+c312907e68d4d3dd36264dd1ff36570d *man/plot.eiopt2.Rd
+3a4137e07718163a0cee4bcde32d8f06 *man/print.eiopt2.Rd
+ada78acba942ef93ca871c79f808bf61 *man/print.summary.eiopt2.Rd
+7d0240d209993c488f415c4674fa9421 *man/summary.eiopt2.Rd
